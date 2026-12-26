@@ -116,5 +116,12 @@ function ludoistic_footer_text(): string
         }
     }
 
-    return implode(' &bull; ', $parts);
+    return do_shortcode(implode(' &bull; ', $parts)); // WordPress runs shortcodes before it adds patterns.
 }
+
+/** This year, for copyright lines: [year] */
+function ludoistic_year(): string
+{
+    return wp_date('Y');
+}
+add_shortcode('year', 'ludoistic_year');

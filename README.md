@@ -28,6 +28,10 @@ Footer Pages: colophon, legal
 
 `Footer Pages` lists page slugs. Any that don't exist on the site are left out. The top of `style.css` lists the fonts and colours a game can change. Wiki banner pictures, such as `.systemmap-background`, go in the game's file too.
 
+## Shortcodes
+
+`[year]` shows the current year, in pages and in a game's `Footer Notice`.
+
 ## What replaces what in Ipsum
 
 The files in `patterns` use Ipsum's own pattern names, which is how they take the place of its header, footer, phone menu and floating search. After an Ipsum update, check those four still show.
