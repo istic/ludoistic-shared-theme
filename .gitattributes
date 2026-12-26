@@ -1,0 +1,13 @@
+* text=auto eol=lf
+
+*.css diff=css
+*.html diff=html
+*.md diff=markdown
+*.php diff=php
+
+# Left out of the release zip, which only holds what WordPress needs.
+/.* export-ignore
+/bin export-ignore
+/composer.* export-ignore
+/pint.json export-ignore
+/tests export-ignore

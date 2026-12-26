@@ -5,23 +5,23 @@ Footer Notice: Warhammer 40k and all associated imagery are &copy; <a href="http
 Footer Pages: colophon, legal
 */
 :root {
-	--game-heading-font: fleisch-wolf, sans-serif;
-	--game-heading-weight: 400;
+    --game-heading-font: fleisch-wolf, sans-serif;
+    --game-heading-weight: 400;
 }
 
 .dud-jumbotron {
-	--notch: 30px;
-	clip-path: polygon(0 var(--notch), var(--notch) 0, calc(100% - var(--notch)) 0, 100% var(--notch), 100% calc(100% - var(--notch)), calc(100% - var(--notch)) 100%, var(--notch) 100%, 0 calc(100% - var(--notch)));
+    --notch: 30px;
+    clip-path: polygon(0 var(--notch), var(--notch) 0, calc(100% - var(--notch)) 0, 100% var(--notch), 100% calc(100% - var(--notch)), calc(100% - var(--notch)) 100%, var(--notch) 100%, 0 calc(100% - var(--notch)));
 }
 
 .systemmap-background {
-	background-image: url("https://art.istic.net/dud-assets/retina/Sector-Map-Red.jpg@900");
+    background-image: url("https://art.istic.net/dud-assets/retina/Sector-Map-Red.jpg@900");
 }
 
 .vitruvian-background {
-	background-image: url("https://art.istic.net/dud-assets/jumbotron/vitruvian-mechanicus.jpg");
+    background-image: url("https://art.istic.net/dud-assets/jumbotron/vitruvian-mechanicus.jpg");
 }
 
 .blackhole-background {
-	background-image: url("https://art.istic.net/dud-assets/jumbotron/black-hole-4092609_960_720.jpg");
+    background-image: url("https://art.istic.net/dud-assets/jumbotron/black-hole-4092609_960_720.jpg");
 }

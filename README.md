@@ -4,8 +4,8 @@ One look for every larp site on Ludoistic, with a stylesheet per game. It's a ch
 
 ## Install
 
-1. Put these files in `wp-content/themes/ludoistic`. The folder has to have that name.
-2. In Network Admin, under Themes, enable Ludoistic.
+1. In Network Admin, upload `ludoistic.zip` from the [latest release](https://github.com/istic/ludoistic-shared-theme/releases/latest) under Themes. If you clone this repository instead, the folder in `wp-content/themes` has to be called `ludoistic`.
+2. In Network Admin, enable Ludoistic for the network.
 3. On each game's site, activate it under Appearance, then choose the game under Settings, General, "Game look".
 
 Menus carry over from Ipsum. Changes made to Ipsum in the Site Editor don't, but they come back if you switch back to it.
@@ -22,7 +22,7 @@ Footer Notice: &copy; <a href="https://example.com">Somebody</a>
 Footer Pages: colophon, legal
 */
 :root {
-	--game-heading-font: fleisch-wolf, sans-serif;
+    --game-heading-font: fleisch-wolf, sans-serif;
 }
 ```
 
@@ -34,10 +34,13 @@ The files in `patterns` use Ipsum's own pattern names, which is how they take th
 
 WordPress remembers a theme's patterns until its version changes, so raise `Version` in `style.css` whenever you change them.
 
-## Check it
-
-On a site with the theme active and a page called "Colophon":
+## Work on it
 
 ```bash
-wp eval-file wp-content/themes/ludoistic/tests/check.php --url=<site>
+composer install
+pre-commit install
 ```
+
+`composer test` checks the theme in a throwaway WordPress. It needs [WP-CLI](https://wp-cli.org) and an empty database, set with `DB_NAME`, `DB_USER`, `DB_PASSWORD` and `DB_HOST`. `composer format` tidies the PHP.
+
+To release, raise `Version` in `style.css`, merge it, then run the "[Release] Publish the theme" workflow.

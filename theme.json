@@ -1,28 +1,28 @@
 {
-	"$schema": "https://schemas.wp.org/trunk/theme.json",
-	"version": 3,
-	"settings": {
-		"color": {
-			"palette": [
-				{ "color": "#fcfcfc", "name": "Base", "slug": "base" },
-				{ "color": "#1c1c1c", "name": "Contrast", "slug": "contrast" },
-				{ "color": "#8b1212", "name": "Accent", "slug": "accent-1" },
-				{ "color": "#000000", "name": "Strong Contrast", "slug": "accent-3" },
-				{ "color": "#0a0a0a08", "name": "Surface", "slug": "accent-5" },
-				{ "color": "#0a0a0a33", "name": "Border", "slug": "accent-6" }
-			]
-		},
-		"layout": { "contentSize": "720px", "wideSize": "1140px" }
-	},
-	"styles": {
-		"elements": {
-			"heading": {
-				"typography": { "fontFamily": "var(--game-heading-font)", "fontWeight": "var(--game-heading-weight)" }
-			},
-			"link": {
-				"color": { "text": "var(--wp--preset--color--accent-1)" }
-			}
-		},
-		"typography": { "fontFamily": "var(--game-text-font)" }
-	}
+    "$schema": "https://schemas.wp.org/trunk/theme.json",
+    "version": 3,
+    "settings": {
+        "color": {
+            "palette": [
+                { "color": "#fcfcfc", "name": "Base", "slug": "base" },
+                { "color": "#1c1c1c", "name": "Contrast", "slug": "contrast" },
+                { "color": "#8b1212", "name": "Accent", "slug": "accent-1" },
+                { "color": "#000000", "name": "Strong Contrast", "slug": "accent-3" },
+                { "color": "#0a0a0a08", "name": "Surface", "slug": "accent-5" },
+                { "color": "#0a0a0a33", "name": "Border", "slug": "accent-6" }
+            ]
+        },
+        "layout": { "contentSize": "720px", "wideSize": "1140px" }
+    },
+    "styles": {
+        "elements": {
+            "heading": {
+                "typography": { "fontFamily": "var(--game-heading-font)", "fontWeight": "var(--game-heading-weight)" }
+            },
+            "link": {
+                "color": { "text": "var(--wp--preset--color--accent-1)" }
+            }
+        },
+        "typography": { "fontFamily": "var(--game-text-font)" }
+    }
 }

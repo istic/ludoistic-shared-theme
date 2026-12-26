@@ -13,201 +13,201 @@ Text Domain: ludoistic
 
 /* What a game can change. Set these again in games/<game>.css. */
 :root {
-	--game-heading-font: var(--wp--preset--font-family--manrope);
-	--game-heading-weight: 500;
-	--game-text-font: var(--wp--preset--font-family--inter);
-	--game-bar: linear-gradient(to bottom, #45484d, #000);
-	--game-bar-hover: linear-gradient(to bottom, #45484d, #5b0e0e);
-	--game-bar-menu: #1a1a1a;
-	--game-bar-text: #fff;
+    --game-heading-font: var(--wp--preset--font-family--manrope);
+    --game-heading-weight: 500;
+    --game-text-font: var(--wp--preset--font-family--inter);
+    --game-bar: linear-gradient(to bottom, #45484d, #000);
+    --game-bar-hover: linear-gradient(to bottom, #45484d, #5b0e0e);
+    --game-bar-menu: #1a1a1a;
+    --game-bar-text: #fff;
 }
 
 /* The bar across the top */
 .game-bar {
-	background: var(--game-bar);
-	color: var(--game-bar-text);
-	padding-inline: var(--wp--preset--spacing--40);
+    background: var(--game-bar);
+    color: var(--game-bar-text);
+    padding-inline: var(--wp--preset--spacing--40);
 }
 
 .game-bar > .wp-block-group {
-	column-gap: var(--wp--preset--spacing--30);
-	row-gap: 0;
-	margin-inline: auto;
-	max-width: 80rem;
-	min-height: 3.5rem;
+    column-gap: var(--wp--preset--spacing--30);
+    row-gap: 0;
+    margin-inline: auto;
+    max-width: 80rem;
+    min-height: 3.5rem;
 }
 
 .game-bar :where(a, button) {
-	color: inherit;
+    color: inherit;
 }
 
 .game-bar a:hover {
-	color: inherit;
+    color: inherit;
 }
 
 .game-bar .wp-block-site-title {
-	font-family: var(--game-heading-font);
-	font-size: 1.5rem;
-	font-weight: var(--game-heading-weight);
-	line-height: 1.2;
-	margin-block: 0.6rem 0.4rem;
-	margin-inline-end: auto;
+    font-family: var(--game-heading-font);
+    font-size: 1.5rem;
+    font-weight: var(--game-heading-weight);
+    line-height: 1.2;
+    margin-block: 0.6rem 0.4rem;
+    margin-inline-end: auto;
 }
 
 .game-bar .wp-block-site-title a {
-	text-decoration: none;
+    text-decoration: none;
 }
 
 .game-bar :not(.is-menu-open) > * > * > * > .wp-block-navigation__container.wp-block-navigation__container {
-	gap: 0;
+    gap: 0;
 }
 
 .game-bar :not(.is-menu-open) > * > * > * > .wp-block-navigation__container > .wp-block-navigation-item {
-	align-self: stretch;
-	min-height: 3.5rem;
-	padding-inline: 0.75rem;
+    align-self: stretch;
+    min-height: 3.5rem;
+    padding-inline: 0.75rem;
 }
 
 .game-bar :not(.is-menu-open) > * > * > * > .wp-block-navigation__container > .wp-block-navigation-item:is(:hover, :focus-within) {
-	background: var(--game-bar-hover);
+    background: var(--game-bar-hover);
 }
 
 .game-bar .wp-block-navigation .wp-block-navigation__submenu-container.wp-block-navigation__submenu-container {
-	background: var(--game-bar-menu);
-	color: var(--game-bar-text);
+    background: var(--game-bar-menu);
+    color: var(--game-bar-text);
 }
 
 .game-bar .wp-block-navigation__submenu-container a:hover {
-	background: #ffffff1f;
+    background: #ffffff1f;
 }
 
 .game-bar .wp-block-search {
-	flex: 1 1 8rem;
-	max-width: 12rem;
-	min-width: 0;
-	font-size: var(--wp--preset--font-size--small);
-	margin-block: 0.5rem;
+    flex: 1 1 8rem;
+    max-width: 12rem;
+    min-width: 0;
+    font-size: var(--wp--preset--font-size--small);
+    margin-block: 0.5rem;
 }
 
 .game-bar .wp-block-search .wp-block-search__inside-wrapper {
-	background: #ffffff1f;
-	border-color: #ffffff66;
-	padding: 0;
+    background: #ffffff1f;
+    border-color: #ffffff66;
+    padding: 0;
 }
 
 .game-bar .wp-block-search .wp-block-search__input {
-	background: none;
-	color: inherit;
-	font-size: inherit;
-	min-width: 0;
-	padding: 0.4rem 0.6rem;
+    background: none;
+    color: inherit;
+    font-size: inherit;
+    min-width: 0;
+    padding: 0.4rem 0.6rem;
 }
 
 .game-bar .wp-block-search .wp-block-search__input::placeholder {
-	color: inherit;
+    color: inherit;
 }
 
 .game-bar .wp-block-search .wp-block-search__button {
-	background: none;
-	border: 0;
-	color: inherit;
-	margin: 0;
-	padding: 0.25rem 0.5rem;
+    background: none;
+    border: 0;
+    color: inherit;
+    margin: 0;
+    padding: 0.25rem 0.5rem;
 }
 
 @media (max-width: 781px) {
-	.game-bar > .wp-block-group {
-		padding-block: 0.4rem 0.75rem;
-		row-gap: 0.25rem;
-	}
+    .game-bar > .wp-block-group {
+        padding-block: 0.4rem 0.75rem;
+        row-gap: 0.25rem;
+    }
 
-	.game-bar .wp-block-search {
-		flex-basis: 100%;
-		max-width: none;
-		font-size: 1rem;
-		margin: 0;
-		order: 1;
-	}
+    .game-bar .wp-block-search {
+        flex-basis: 100%;
+        max-width: none;
+        font-size: 1rem;
+        margin: 0;
+        order: 1;
+    }
 }
 
 /* The menu on phones */
 .game-menu {
-	min-height: 100vh;
-	padding-block: 1rem 3rem;
+    min-height: 100vh;
+    padding-block: 1rem 3rem;
 }
 
 .game-menu .wp-block-navigation-overlay-close {
-	display: flex;
-	margin-inline-start: auto;
+    display: flex;
+    margin-inline-start: auto;
 }
 
 .game-menu .wp-block-navigation .wp-block-navigation__container.wp-block-navigation__container .wp-block-navigation-item.wp-block-navigation-item {
-	align-items: flex-start;
-	min-height: 0;
-	padding-inline: 0;
+    align-items: flex-start;
+    min-height: 0;
+    padding-inline: 0;
 }
 
 .game-menu .wp-block-navigation .wp-block-navigation-item__content.wp-block-navigation-item__content.wp-block-navigation-item__content {
-	padding-block: 0.4rem !important;
+    padding-block: 0.4rem !important;
 }
 
 .game-menu .wp-block-navigation__container > .has-child > .wp-block-navigation-item__content {
-	font-family: var(--game-heading-font);
-	font-size: 1.4rem;
-	font-weight: var(--game-heading-weight);
+    font-family: var(--game-heading-font);
+    font-size: 1.4rem;
+    font-weight: var(--game-heading-weight);
 }
 
 .game-menu .wp-block-navigation .wp-block-navigation__submenu-container.wp-block-navigation__submenu-container {
-	background: none;
-	padding-inline-start: 1rem !important;
+    background: none;
+    padding-inline-start: 1rem !important;
 }
 
 /* Wiki banners */
 .jumbotron {
-	background: #222 center / cover no-repeat;
-	color: #eee;
-	padding: clamp(3rem, 10vw, 7rem) clamp(1.5rem, 5vw, 4rem);
-	text-shadow: 2px 2px 5px #000;
+    background: #222 center / cover no-repeat;
+    color: #eee;
+    padding: clamp(3rem, 10vw, 7rem) clamp(1.5rem, 5vw, 4rem);
+    text-shadow: 2px 2px 5px #000;
 }
 
 .wp-block-post-content > .jumbotron.jumbotron {
-	max-width: var(--wp--style--global--wide-size);
+    max-width: var(--wp--style--global--wide-size);
 }
 
 .jumbotron :is(h1, h2, p) {
-	margin: 0;
+    margin: 0;
 }
 
 .jumbotron h1 {
-	font-size: clamp(2rem, 6vw, 4rem);
-	line-height: 1.1;
+    font-size: clamp(2rem, 6vw, 4rem);
+    line-height: 1.1;
 }
 
 /* Wide tables scroll inside the page, so rules stay readable on phones. */
 .wp-block-table {
-	overflow-x: auto;
+    overflow-x: auto;
 }
 
 @media (max-width: 781px) {
-	.wp-block-table:is(.alignleft, .alignright) {
-		float: none;
-		margin-inline: 0;
-	}
+    .wp-block-table:is(.alignleft, .alignright) {
+        float: none;
+        margin-inline: 0;
+    }
 }
 
 /* Footer */
 .game-footer {
-	border-block-start: 1px solid var(--wp--preset--color--accent-6);
-	font-size: var(--wp--preset--font-size--small);
-	column-gap: 1.5rem;
-	display: flex;
-	flex-wrap: wrap;
-	justify-content: center;
-	margin-block-start: var(--wp--preset--spacing--60);
-	padding: var(--wp--preset--spacing--40);
-	text-align: center;
+    border-block-start: 1px solid var(--wp--preset--color--accent-6);
+    font-size: var(--wp--preset--font-size--small);
+    column-gap: 1.5rem;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-block-start: var(--wp--preset--spacing--60);
+    padding: var(--wp--preset--spacing--40);
+    text-align: center;
 }
 
 .game-footer > * {
-	margin: 0;
+    margin: 0;
 }
