@@ -42,11 +42,10 @@ try {
     $check('puts search in the header', str_contains(do_blocks('<!-- wp:template-part {"slug":"header","theme":"ludoistic"} /-->'), 'type="search"'));
     $check('has no floating search', ! str_contains(do_blocks('<!-- wp:template-part {"slug":"search-bar","theme":"ludoistic"} /-->'), 'type="search"'));
     $check('puts the year in page text', str_contains(apply_filters('the_content', '<!-- wp:paragraph --><p>&copy; [year]</p><!-- /wp:paragraph -->'), ' '.wp_date('Y').'</p>'));
-    update_option('ludoistic_game', '');
-    $yearAsName = fn (): string => '[year]';
-    add_filter('pre_option_blogname', $yearAsName);
-    $check('puts the year in the footer', ludoistic_footer_text() === '&copy; '.wp_date('Y'));
-    remove_filter('pre_option_blogname', $yearAsName);
+    $check('puts the year in a game\'s notice', ludoistic_footer_text(['notice' => '&copy; [year] Us']) === '&copy; '.wp_date('Y').' Us');
+    wp_update_post(['ID' => get_page_by_path('colophon')->ID, 'post_title' => 'Colophon [year]']);
+    $check('leaves page titles alone in the footer', str_contains(ludoistic_footer_text(['pages' => ['colophon']]), '>Colophon [year]</a>'));
+    wp_update_post(['ID' => get_page_by_path('colophon')->ID, 'post_title' => 'Colophon']);
     $fonts = wp_get_global_settings(['typography', 'fontFamilies', 'theme']);
     $check('keeps Ipsum\'s own fonts', count($fonts) >= 7);
 } finally {
