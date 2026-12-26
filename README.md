@@ -41,6 +41,6 @@ composer install
 pre-commit install
 ```
 
-`composer test` checks the theme in a throwaway WordPress. It needs [WP-CLI](https://wp-cli.org) and an empty database, set with `DB_NAME`, `DB_USER`, `DB_PASSWORD` and `DB_HOST`. `composer format` tidies the PHP.
+`composer test` checks the theme in a throwaway WordPress. It needs an empty database, set with `DB_NAME`, `DB_USER`, `DB_PASSWORD` and `DB_HOST`. `composer format` tidies the PHP.
 
 To release, raise `Version` in `style.css`, merge it, then run the "[Release] Publish the theme" workflow.

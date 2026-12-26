@@ -35,7 +35,8 @@ jobs:
         with:
           php-version: ${{ matrix.php }}
           extensions: mysqli, gd, dom, mbstring
-          tools: composer:v2, wp-cli
+          tools: composer:v2
+      - run: composer install --no-interaction --no-progress --prefer-dist
       - run: composer test
 
   lint:

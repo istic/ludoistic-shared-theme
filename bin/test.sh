@@ -1,12 +1,13 @@
 #!/usr/bin/env bash
-# Checks the theme in a throwaway WordPress. Needs WP-CLI and an empty database:
+# Checks the theme in a throwaway WordPress. Needs an empty database:
 #   DB_NAME=wptest DB_USER=wp DB_PASSWORD=wp DB_HOST=127.0.0.1 composer test
 set -euo pipefail
 
 theme=$(cd "$(dirname "$0")/.." && pwd)
 site=$(mktemp -d)
 trap 'rm -rf "$site"' EXIT
-wp() { command wp --path="$site" "$@"; }
+export WP_CLI_PHP_ARGS="${WP_CLI_PHP_ARGS:--d memory_limit=512M}"
+wp() { "$theme/vendor/bin/wp" --path="$site" "$@"; }
 
 wp core download --version="${WP_VERSION:-latest}"
 wp config create --dbname="${DB_NAME:-wptest}" --dbuser="${DB_USER:-wp}" --dbpass="${DB_PASSWORD:-wp}" \
