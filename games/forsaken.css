@@ -5,11 +5,11 @@ Footer Notice: &copy; <a href="https://www.carcosadreams.com">Carcosa Dreams</a>
 Footer Pages: colophon
 */
 :root {
-	--game-heading-font: mason-sans, sans-serif;
-	--game-heading-weight: 400;
-	--game-text-font: var(--wp--preset--font-family--stix-two-text);
+    --game-heading-font: mason-sans, sans-serif;
+    --game-heading-weight: 400;
+    --game-text-font: var(--wp--preset--font-family--stix-two-text);
 }
 
 .keepers-background {
-	background-image: url("https://art.istic.net/alba-assets/keepers.jpg");
+    background-image: url("https://art.istic.net/alba-assets/keepers.jpg");
 }
