@@ -102,11 +102,16 @@ add_filter('render_block_core/post-title', function (string $title): string {
     return $isThisPage ? ludoistic_hide_repeated_title($title, get_post()->post_content, is_front_page()) : $title;
 }, 5); // Before the wiki importer adds its breadcrumbs, which should stay.
 
-/** The footer's text: the game's notice, then links to its pages. */
-function ludoistic_footer_text(): string
+/**
+ * The footer's text: the game's notice, then links to its pages.
+ *
+ * @param  array{notice?: string, pages?: list<string>}|null  $game  the site's own game if left out
+ */
+function ludoistic_footer_text(?array $game = null): string
 {
-    $game = ludoistic_game();
-    $parts = [wp_kses_post($game['notice'] ?? '') ?: '&copy; '.esc_html(get_bloginfo('name'))];
+    $game ??= ludoistic_game();
+    // WordPress runs shortcodes before it adds patterns, so the notice's have to run here.
+    $parts = [do_shortcode(wp_kses_post($game['notice'] ?? '')) ?: '&copy; '.esc_html(get_bloginfo('name'))];
 
     foreach ($game['pages'] ?? [] as $slug) {
         $page = get_page_by_path($slug);
@@ -117,4 +122,13 @@ function ludoistic_footer_text(): string
     }
 
     return implode(' &bull; ', $parts);
+}
+
+/** This year, for copyright lines: [year] */
+function ludoistic_year(): string
+{
+    return wp_date('Y');
+}
+if (! shortcode_exists('year')) {
+    add_shortcode('year', 'ludoistic_year');
 }
