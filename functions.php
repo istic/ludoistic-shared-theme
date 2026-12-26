@@ -129,4 +129,6 @@ function ludoistic_year(): string
 {
     return wp_date('Y');
 }
-add_shortcode('year', 'ludoistic_year');
+if (! shortcode_exists('year')) {
+    add_shortcode('year', 'ludoistic_year');
+}
